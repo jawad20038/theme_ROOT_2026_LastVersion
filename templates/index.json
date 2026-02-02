@@ -1,0 +1,133 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_cGnTFt": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name__2",
+      "settings": {
+        "advanced_heading": false,
+        "heading": "",
+        "heading_richtext": "<h2>Your headline here</h2>",
+        "full-width-enabled": true,
+        "slide_height": "adapt_to_first_image",
+        "desktop_fixed_height": 320,
+        "mobile_fixed_height": 460,
+        "desktop_image": "shopify://shop_images/magnifics_upscale-mk6F5cecVIWf4C5h47hm-Design_sans_titre_63.webp",
+        "desktop_text_vertical_position": "bottom",
+        "desktop_text_horizontal_position": "left",
+        "mobile_image": "shopify://shop_images/updated_image.webp",
+        "mobile_text_vertical_position": "bottom",
+        "mobile_text_horizontal_position": "center",
+        "color-heading": "#ffffff",
+        "section-color-overlay": "#000000",
+        "section-color-overlay-opacity": 20,
+        "color-body-text": "#ffffff",
+        "text-container-color": "#000000",
+        "color-overlay-opacity": 20,
+        "margin-top": 0,
+        "margin-bottom": 0,
+        "lcp_optimize": false
+      }
+    },
+    "brands_Qqqitm": {
+      "type": "brands",
+      "blocks": {
+        "image_TDiKVa": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/VOGUE_revista_-_logo_2.png",
+            "link": ""
+          }
+        },
+        "image_BJDVpH": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Comopolitan_Magazine_Logo_svg_1.webp",
+            "link": ""
+          }
+        },
+        "image_7wpd7G": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/Marie_Claire_Magazine_logo.svg_1.webp",
+            "link": ""
+          }
+        },
+        "image_AhiTP4": {
+          "type": "image",
+          "settings": {
+            "desktop_image": "shopify://shop_images/logo-seo_1.webp",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_TDiKVa",
+        "image_BJDVpH",
+        "image_7wpd7G",
+        "image_AhiTP4"
+      ],
+      "name": "t:sections.brands.settings.presets.name",
+      "settings": {
+        "advanced_heading": false,
+        "heading": "Vu sur",
+        "heading_richtext": "<h2>Your headline here</h2>",
+        "animation": "marquee",
+        "animation_speed": "50",
+        "color-body-text": "transparent",
+        "background_color": "transparent",
+        "margin-top": 20,
+        "margin-bottom": 0
+      }
+    },
+    "featured_collection_8cfCD3": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "advanced_heading": false,
+        "title": "Bestseller",
+        "heading_richtext": "<h2>Your headline here</h2>",
+        "disable_on_mobile": false,
+        "hide_empty_section": false,
+        "collection": "",
+        "product_list": [
+          "hairmagic-hairline-powder"
+        ],
+        "products_to_show": 4,
+        "enable_stack_products": false,
+        "show_view_all": true,
+        "button_select": "primary",
+        "number_of_column_desktop": 4,
+        "spacing_desktop": "16",
+        "make_products_full_width": true,
+        "number_of_column_mobile": 2.1,
+        "spacing_mobile": "16",
+        "text_alignment": "left",
+        "image_ratio": "square",
+        "show_video": false,
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "enable_vendor_link": false,
+        "show_product_rating": false,
+        "enable_quick_add_button": false,
+        "color-body-text": "transparent",
+        "background_color": "#fcf8fc",
+        "margin-top": 0,
+        "margin-bottom": 20
+      }
+    }
+  },
+  "order": [
+    "image_banner_cGnTFt",
+    "brands_Qqqitm",
+    "featured_collection_8cfCD3"
+  ]
+}
